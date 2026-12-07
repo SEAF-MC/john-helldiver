@@ -710,20 +710,7 @@
       }
     }
   ],
-  "pinData": {
-    "kick void?": [
-      {
-        "json": {
-          "guild": "1199140895937810473",
-          "channel": "1396619504959619145",
-          "message": "1560561412353294467"
-        },
-        "pairedItem": {
-          "item": 0
-        }
-      }
-    ]
-  },
+  "pinData": {},
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate"
@@ -740,6 +727,6 @@
   "staticData": null,
   "tags": [],
   "triggerCount": 0,
-  "updatedAt": "2026-10-29T17:44:01.798Z",
+  "updatedAt": "2026-12-07T09:08:20.036Z",
   "versionId": "a9b58527-8c56-44e6-831c-9a014eb1b1e0"
 }
